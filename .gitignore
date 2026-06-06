@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+
+# Large audio files
+karlskrona/*.wav
+
+# Large video outputs
+plots/*.mp4
+
+# Per-clip PNGs (210 files)
+plots/per_clip/
